@@ -1,0 +1,6 @@
+.idea
+venv
+.venv
+__pycache__git add .
+git commit -m "add gitignore"
+git push origin master
