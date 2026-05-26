@@ -1,2 +1,0 @@
-git config --global user.name "meazboyz"
-git config --global user.email "git remote add origin https://github.com/meazboyz/OOP-67-1.git@gmail.com"
